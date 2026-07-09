@@ -7,8 +7,7 @@ const demos = [
     id: "phone",
     title: "Real-Life Phone Scam Interception",
     subtitle: "A parent hangs up after a 2-second clone alert.",
-    thumb:
-      "https://images.unsplash.com/photo-1640622304233-7335e936f11b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwzfHxmYW1pbHklMjB2aWRlbyUyMGNhbGx8ZW58MHx8fHwxNzgzNTMwNTE3fDA&ixlib=rb-4.1.0&q=85",
+    thumb: "/demos/phone-scam.png",
     duration: "0:14",
     tag: "IRL",
   },
@@ -16,8 +15,7 @@ const demos = [
     id: "zoom",
     title: "Zoom Deepfake Executive Impersonation Blocked",
     subtitle: "Enterprise security catches a synthetic voice clone request.",
-    thumb:
-      "https://images.unsplash.com/photo-1616531770192-6eaea74c2456?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwyfHxidXNpbmVzcyUyMHZpZGVvJTIwY29uZmVyZW5jZXxlbnwwfHx8fDE3ODM1MzA1MTd8MA&ixlib=rb-4.1.0&q=85",
+    thumb: "/demos/zoom-deepfake.png",
     duration: "0:22",
     tag: "ENT",
   },
@@ -25,8 +23,7 @@ const demos = [
     id: "chrome",
     title: "Chrome Extension Isolating Social Engineering Audio",
     subtitle: "Muting and quarantining a malicious social clip in-browser.",
-    thumb:
-      "https://images.unsplash.com/photo-1612831455359-970e23a1e4e9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2MzR8MHwxfHNlYXJjaHwxfHxidXNpbmVzcyUyMHZpZGVvJTIwY29uZmVyZW5jZXxlbnwwfHx8fDE3ODM1MzA1MTd8MA&ixlib=rb-4.1.0&q=85",
+    thumb: "/demos/chrome-extension.png",
     duration: "0:11",
     tag: "WEB",
   },

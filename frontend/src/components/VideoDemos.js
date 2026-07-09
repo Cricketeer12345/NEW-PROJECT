@@ -7,8 +7,7 @@ const demos = [
     id: "phone",
     title: "Real-Life Phone Scam Interception",
     subtitle: "A parent hangs up after a 2-second clone alert.",
-    thumb:
-      "https://images.unsplash.com/photo-1640622304233-7335e936f11b?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzOTB8MHwxfHNlYXJjaHwzfHxmYW1pbHklMjB2aWRlbyUyMGNhbGx8ZW58MHx8fHwxNzgzNTMwNTE3fDA&ixlib=rb-4.1.0&q=85",
+    thumb: "/demos/phone-scam.png",
     duration: "0:14",
     tag: "IRL",
   },

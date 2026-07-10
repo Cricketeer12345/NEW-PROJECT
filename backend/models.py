@@ -17,7 +17,7 @@ def _now_utc():
 
 
 class WaitlistEntry(Base):
-    __tablename__ = "example"
+    __tablename__ = "waitlist"
 
     id = Column(String(36), primary_key=True, default=_uuid)
     email = Column(String(320), unique=True, nullable=False, index=True)

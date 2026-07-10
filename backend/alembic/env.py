@@ -20,7 +20,7 @@ if config.config_file_name is not None:
     fileConfig(config.config_file_name)
 
 # Sync URL for alembic (no +asyncpg)
-sync_url = os.environ["DATABASE_URL"]
+sync_url = os.environ["DATABASE_URL=postgresql://postgres:RiVaLsFc2026@db.tfqptruyhuyqmyavtqxl.supabase.co:5432/postgres"]
 config.set_main_option("sqlalchemy.url", sync_url)
 
 target_metadata = Base.metadata
